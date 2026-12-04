@@ -4,6 +4,10 @@ TradeMind AI is an educational AI-ready market analysis dashboard for Indian sto
 
 Educational analysis only. Not financial advice. No broker execution or real-money trading is included.
 
+**Live Demo:** https://trademind-ai-delta.vercel.app
+
+> Note: the backend runs on Render's free tier, so the first load can take up to a minute while it wakes up.
+
 ## Features
 
 - FastAPI backend with health, market, indicator, analysis, and risk endpoints
